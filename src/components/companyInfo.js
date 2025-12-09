@@ -1,0 +1,1 @@
+export const companyInfo = `working 24/7 all year. use wolt service for ordering` 
